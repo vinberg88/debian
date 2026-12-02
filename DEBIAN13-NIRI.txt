@@ -1,0 +1,322 @@
+Debian 13 and NIRI desktop - WSL - Install NIRI via Debian 13 - Windows - Linux - GitHUB - YouTUBE - 2026
+
+
+How to install NIRI desktop via Debian 13 - WSL - TEXT VIA GITHUB
+COMMING SONE...
+
+How to install NIRI desktop via Debian 13 - WSL - MOVIE VIA YOUTUBE
+COMMING SONE...
+
+
+Install Debian 13 via powershell: wsl --install -d Debian --name Bebian13
+
+You can download Debian 13 here for WSL: https://github.com/vinberg88/debian
+
+
+TOOLS THAT I USE FOR MICROSOFT AND Debian 13 - 2026 - NIRI desktop
+
+Raft WSL - Handel WSL image easy and Linux for WSL and Windows 11.
+https://apps.microsoft.com/detail/9msmjqd017x7?hl=en-US&gl=US
+
+
+                               Debian 13 AND NIRI DESKTOP VIA WSL FOR WINDOWS 11 - 2026
+       _,met$$$$$gg.           
+    ,g$$$$$$$$$$$$$$$P.        MEDIA MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+  ,g$$P"        """Y$$.".   
+ ,$$P'              `$$$.      OS: Debian 13 x86_64
+',$$P       ,ggs.     `$$b:   
+`d$$'     ,$P"'   .    $$$     Host: Windows Subsystem for Linux - DS14 (3.0.5.0)
+ $$P      d$'     ,    $$P     
+ $$:      $$.   -    ,d$$'     Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+ $$;      Y$b._   _,d$P'       
+ Y$$.    `.`"Y$$$$P"'          OS: Windows 11 Pro for Workstations (26H2) x86_64
+ `$$b      "-.__               
+  `Y$$                         Debian 13 - https://github.com/vinberg88/debian
+   `Y$$.                       
+     `$$b.                     EMAIL: vinberg@duck.com
+       `Y$$b.             
+          `"Y$b._              Find me here: https://github.com/vinberg88
+              `"""            
+                             ❤️ THANK YOU FOR TESTING Debian 13 and NIRI DEKSTOP via WSL ❤️
+                             
+
+About Debian 13 - https://www.debian.org 
+
+Debian is a popular and freely available computer
+operating system (OS) that uses a Unix-like
+kernel-- typically Linux -- alongside other program
+components, many of which come from GNU Project. 
+Debian can be downloaded over the internet or, for
+a small charge, obtained on CD, DVD, Blu-ray disc or
+USB flash drive.
+
+About NIRI Desktop for Debian 13 - https://duxlabs.dev
+
+Windows are arranged in columns on an infinite strip going to the
+right. Opening a new window never causes existing windows to resize.
+Every monitor has its ownseparate window strip. Windows can never
+"overflow" onto an adjacent monitor. Workspaces are dynamic and
+arranged vertically. Every monitor has an independent set of
+workspaces, and there's always one empty workspace present all
+the way down. The workspace arrangement is preserved across
+disconnecting and connecting monitors where it makes sense.
+When a monitor disconnects, its workspaces will move to another
+monitor, but upon reconnection they will move back to the
+original monitor.
+
+Find More About WSL and Linux Here for Microsoft and Windows subsystem for Linux.
+
+https://github.com/vinberg88
+
+------------------------------
+
+Time to start install of NIRI desktop via Debian 13
+
+Download Debian 13: https://github.com/vinberg88/debian
+
+When downloaded click on blue icon and you are almost done. Setup User and Password.
+
+----------------------------------------------
+
+Update All after install - Debian 13
+
+Type in terminal: cd
+
+sudo apt update && sudo apt install bash* -y
+echo '. /usr/bin/bashacks' >> $HOME/.bashrc && source $HOME/.bashrc
+echo $SHELL
+sudo apt update && sudo apt upgrade -y
+
+----------------------------------------------
+
+Install some Basic Programs for Debian 13 and NIRI Desktop.
+
+sudo apt install git curl nano sudo bash git wget npm -y
+sudo apt install ibus bash git wget curl pipx dracut dbus* systemd dialog rsync systemd-resolved* -y
+
+----------------------------------------------
+
+Copy and paste in terminal. NO STRESS... Fix Dbus problem for Debian 13
+
+sudo systemctl disable --now dbus-broker.service
+sudo systemctl enable --now dbus.service
+sudo systemctl restart dbus.service
+
+----------------------------------------------
+
+REBOOT Debian 13 - REBOOT Debian 13 - REBOOT Debian 13
+
+----------------------------------------------
+
+                               Debian 13 AND NIRI DESKTOP VIA WSL FOR WINDOWS 11 - 2026
+       _,met$$$$$gg.           
+    ,g$$$$$$$$$$$$$$$P.        MEDIA MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+  ,g$$P"        """Y$$.".   
+ ,$$P'              `$$$.      OS: Debian 13 x86_64
+',$$P       ,ggs.     `$$b:   
+`d$$'     ,$P"'   .    $$$     Host: Windows Subsystem for Linux - DS14 (3.0.5.0)
+ $$P      d$'     ,    $$P     
+ $$:      $$.   -    ,d$$'     Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+ $$;      Y$b._   _,d$P'       
+ Y$$.    `.`"Y$$$$P"'          OS: Windows 11 Pro for Workstations (26H2) x86_64
+ `$$b      "-.__               
+  `Y$$                         Debian 13 - https://github.com/vinberg88/debian
+   `Y$$.                       
+     `$$b.                     EMAIL: vinberg@duck.com
+       `Y$$b.             
+          `"Y$b._              Find me here: https://github.com/vinberg88
+              `"""            
+                             ❤️ THANK YOU FOR TESTING Debian 13 and NIRI DEKSTOP via WSL ❤️
+
+----------------------------------------------
+
+Run this script =] Jump over this in menu in terminal: dux-greeter
+
+THIS WILL TAKE SOME TIME TO INSTALL. JUST WAIT =)
+
+██████╗ ███╗   ███╗███████╗
+██╔══██╗████╗ ████║██╔════╝
+██║  ██║██╔████╔██║███████╗ Debian 13 AND NIRI - 2026
+██║  ██║██║╚██╔╝██║╚════██║
+██████╔╝██║ ╚═╝ ██║███████║
+╚═════╝ ╚═╝     ╚═╝╚══════╝
+
+Copy and paste in terminal: curl -fsSL https://install.duxlabs.dev | sh
+
+----------------------------------------------
+
+MORE TO INSTALL FOR NIRI =)
+
+wget https://pkg.noctalia.dev/deb/nickh-archive-keyring.deb && sudo dpkg -i nickh-archive-keyring.deb
+
+sudo wget -O /etc/apt/sources.list.d/noctalia-trixie.sources https://pkg.noctalia.dev/deb/noctalia-trixie.sources
+
+sudo apt update
+sudo apt install noctalia
+
+sudo apt install -t trixie-backports umbriel
+
+sudo apt install luciole
+
+----------------------------------------------
+
+Install some wallpapers - 1 gig!
+
+git clone https://github.com/Axenide/wallpapers.git
+
+----------------------------------------------
+
+Install this program for Debian 13 - Fastfetch.
+
+sudo apt install fastfetch mpv -y
+
+To test type this in terminal: fastfetch
+
+----------------------------------------------
+
+
+                               Debian 13 AND NIRI DESKTOP VIA WSL FOR WINDOWS 11 - 2026
+       _,met$$$$$gg.           
+    ,g$$$$$$$$$$$$$$$P.        MEDIA MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+  ,g$$P"        """Y$$.".   
+ ,$$P'              `$$$.      OS: Debian 13 x86_64
+',$$P       ,ggs.     `$$b:   
+`d$$'     ,$P"'   .    $$$     Host: Windows Subsystem for Linux - DS14 (3.0.5.0)
+ $$P      d$'     ,    $$P     
+ $$:      $$.   -    ,d$$'     Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+ $$;      Y$b._   _,d$P'       
+ Y$$.    `.`"Y$$$$P"'          OS: Windows 11 Pro for Workstations (26H2) x86_64
+ `$$b      "-.__               
+  `Y$$                         Debian 13 - https://github.com/vinberg88/debian
+   `Y$$.                       
+     `$$b.                     EMAIL: vinberg@duck.com
+       `Y$$b.             
+          `"Y$b._              Find me here: https://github.com/vinberg88
+              `"""            
+                             ❤️ THANK YOU FOR TESTING Debian 13 and NIRI DEKSTOP via WSL ❤️
+
+More info about Wayland
+
+Architecture: x86_64
+Built: 2026-06-25T17:27:16
+OS: Microsoft Azure Linux 3.0 - Wayland
+wslg:            6942bb534b537302a7a22617261d9274db3cfa37
+DirectX-Headers: v1.608.0
+FreeRDP:         c4030980b29322a9cb2190711a5fadeeeb8b6a33
+mesa:            23.1.0
+pulseaudio:      c33051f2296af748ac5cd13e51abfac4d129e4c7
+weston:          a7e35fdab455dce5774b43b8aff682f748307e31
+
+----------------------------------------------
+
+Install Chrome Browser for NIRI desktop.
+
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+sudo apt install ./google-chrome-stable_current_amd64.deb -y
+
+----------------------------------
+
+Install blanket for Debian 13 - Improve focus and increase your productivity by listening to different sounds
+
+sudo apt install blanket* -y
+
+----------------------------------
+
+We will install flatpak! 
+
+sudo apt install flatpak*
+
+sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+----------------------------------
+
+Install Gimp so we can paint - Debian 13 and NIRI - 2026
+
+sudo apt install gimp
+
+----------------------------------
+
+Install LibreOffice so we have a nice office svit for NIRI DMS.
+
+sudo apt install libreoffice
+
+----------------------------------
+
+Install Gnome Terminal.
+
+sudo apt install gnome-terminal
+
+----------------------------------
+
+
+                               Debian 13 AND NIRI DESKTOP VIA WSL FOR WINDOWS 11 - 2026
+       _,met$$$$$gg.           
+    ,g$$$$$$$$$$$$$$$P.        MEDIA MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+  ,g$$P"        """Y$$.".   
+ ,$$P'              `$$$.      OS: Debian 13 x86_64
+',$$P       ,ggs.     `$$b:   
+`d$$'     ,$P"'   .    $$$     Host: Windows Subsystem for Linux - DS14 (3.0.5.0)
+ $$P      d$'     ,    $$P     
+ $$:      $$.   -    ,d$$'     Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+ $$;      Y$b._   _,d$P'       
+ Y$$.    `.`"Y$$$$P"'          OS: Windows 11 Pro for Workstations (26H2) x86_64
+ `$$b      "-.__               
+  `Y$$                         Debian 13 - https://github.com/vinberg88/debian
+   `Y$$.                       
+     `$$b.                     EMAIL: vinberg@duck.com
+       `Y$$b.             
+          `"Y$b._              Find me here: https://github.com/vinberg88
+              `"""            
+                             ❤️ THANK YOU FOR TESTING Debian 13 and NIRI DEKSTOP via WSL ❤️
+
+More info about Wayland - WSLg
+
+Architecture: x86_64
+Built: 2026-06-25 - 17:27:16
+OS: Microsoft Azure Linux 3.0 - Wayland
+wslg:            6942bb534b537302a7a22617261d9274db3cfa37
+DirectX-Headers: v1.608.0
+FreeRDP:         c4030980b29322a9cb2190711a5fadeeeb8b6a33
+mesa:            23.1.0
+pulseaudio:      c33051f2296af748ac5cd13e51abfac4d129e4c7
+weston:          a7e35fdab455dce5774b43b8aff682f748307e31
+
+----------------------------------------------
+
+Restart Debian 13 - Restart Debian 13 - Restart Debian 13 - Restart Debian 13
+
+----------------------------------------------
+
+Now we are ready to start NIRI and Debian 13 - Paste One by One!
+
+
+Copy and paste this to NIRI and it will start: niri-session
+
+
+----------------------------------------------
+
+
+                               Debian 13 AND NIRI DESKTOP VIA WSL FOR WINDOWS 11 - 2026
+       _,met$$$$$gg.           
+    ,g$$$$$$$$$$$$$$$P.        MEDIA MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+  ,g$$P"        """Y$$.".   
+ ,$$P'              `$$$.      OS: Debian 13 x86_64
+',$$P       ,ggs.     `$$b:   
+`d$$'     ,$P"'   .    $$$     Host: Windows Subsystem for Linux - DS14 (3.0.5.0)
+ $$P      d$'     ,    $$P     
+ $$:      $$.   -    ,d$$'     Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+ $$;      Y$b._   _,d$P'       
+ Y$$.    `.`"Y$$$$P"'          OS: Windows 11 Pro for Workstations (26H2) x86_64
+ `$$b      "-.__               
+  `Y$$                         Debian 13 - https://github.com/vinberg88/debian
+   `Y$$.                       
+     `$$b.                     EMAIL: vinberg@duck.com
+       `Y$$b.             
+          `"Y$b._              Find me here: https://github.com/vinberg88
+              `"""            
+                             ❤️ THANK YOU FOR TESTING Debian 13 and NIRI DEKSTOP via WSL ❤️
+
+
+Regards Mattias Vinberg - Sweden - Stockholm - NIRI - Debian 13 - Linux - WSL - WINDOWS 11 - 2026
+
+----------------------------------------------
