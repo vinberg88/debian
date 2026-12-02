@@ -83,6 +83,37 @@ Each desktop section can include:
 
 ---
 
+DEBIAN 13 AND NIRI DMS FOR WSL - 2026
+
+📖 Installation guide via TEXT — https://github.com/vinberg88/debian/blob/main/DEBIAN13-NIRI.txt
+
+▶️ YouTube video — Comming SONE...
+
+<p align="center">
+<a href="https://github.com/vinberg88/debian/blob/main/DEBIAN13-NIRI.txt">
+<img width="1920" height="1080" alt="Debian13-NIRI" src="https://github.com/user-attachments/assets/8fbf24b8-c239-462e-9175-8a79ae4ec393" />
+</p>
+
+About Debian 13 - https://www.debian.org 
+
+Debian is a popular and freely available computer operating system (OS) that uses a Unix-like
+kernel-- typically Linux -- alongside other program components, many of which come from GNU Project. 
+Debian can be downloaded over the internet or, for a small charge, obtained on CD, DVD, Blu-ray disc or
+USB flash drive.
+
+About NIRI DMS for Debian 13 - https://duxlabs.dev
+
+Windows are arranged in columns on an infinite strip going to the right. Opening a new window never causes existing windows to resize.
+Every monitor has its ownseparate window strip. Windows can never "overflow" onto an adjacent monitor. Workspaces are dynamic and
+arranged vertically. Every monitor has an independent set of workspaces, and there's always one empty workspace present all
+the way down. The workspace arrangement is preserved across disconnecting and connecting monitors where it makes sense.
+When a monitor disconnects, its workspaces will move to another monitor, but upon reconnection they will move back to the
+original monitor.
+
+More for WSL look here - https://github.com/vinberg88
+
+---
+
 DEBIAN 14 AND MATE DESKTOP FOR WSL - 2026
 
 Deepin 14 is easy to install and can meet your work needs without additional system configuration.
