@@ -85,6 +85,8 @@ Each desktop section can include:
 
 DEBIAN 13 AND NIRI DMS FOR WSL - 2026
 
+NIRI DMS fro dEBIAN 13 has Everything you need - A complete desktop experience, out of the box-
+
 📖 Installation guide via TEXT — https://github.com/vinberg88/debian/blob/main/DEBIAN13-NIRI.txt
 
 ▶️ YouTube video — Comming SONE...
