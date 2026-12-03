@@ -5,7 +5,7 @@ How to install NIRI desktop via Debian 13 - WSL - TEXT VIA GITHUB
 https://github.com/vinberg88/debian/blob/main/DEBIAN13-NIRI.txt
 
 How to install NIRI desktop via Debian 13 - WSL - MOVIE VIA YOUTUBE
-COMMING SONE...
+https://www.youtube.com/watch?v=wUgUo1gmIdM
 
 
 Install Debian 13 via powershell: wsl --install -d Debian --name Bebian13
