@@ -89,7 +89,7 @@ NIRI DMS for dEBIAN 13 has Everything you need - A complete desktop experience, 
 
 📖 Installation guide via TEXT — https://github.com/vinberg88/debian/blob/main/DEBIAN13-NIRI.txt
 
-▶️ YouTube video — Comming SONE...
+▶️ YouTube video — https://www.youtube.com/watch?v=wUgUo1gmIdM
 
 <p align="center">
 <a href="https://github.com/vinberg88/debian/blob/main/DEBIAN13-NIRI.txt">
